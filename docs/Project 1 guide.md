@@ -332,7 +332,7 @@ data/               documents, indexes, API cache (not in git)
 
 ## The documents
 
-FastAPI repository, commit `7cc661ea2f63568045e62e654fb1f5dc7beabc71`, MIT licence, 159 English Markdown files, about 168,500 words.
+FastAPI repository, commit `a2041abbd9a840b67d3e0567852ac548303bbdde`, MIT licence, 159 English Markdown files, about 172,600 words.
 
 | Finding | Decision |
 |---|---|
